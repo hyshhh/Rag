@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.json
+crops/
+.demo_ships.json
